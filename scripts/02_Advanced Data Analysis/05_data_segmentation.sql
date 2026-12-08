@@ -1,3 +1,23 @@
+
+/*
+===============================================================================
+Cumulative Analysis
+===============================================================================
+Purpose:
+    - Calculate running totals and moving averages for key business metrics.
+    - Track cumulative performance and changes over time.
+    - Identify long-term trends and support business performance analysis.
+
+SQL Functions Used:
+    - Window Functions: SUM() OVER(), AVG() OVER()
+    - PARTITION BY: Segment cumulative calculations by specific dimensions.
+    - ORDER BY: Define the sequence of calculations.
+    - ROWS BETWEEN: Specify the window frame for moving averages.
+===============================================================================
+*/
+
+
+
 /* Segment products into cost ranges and 
 count how many products fall into each segement */
 
