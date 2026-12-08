@@ -1,3 +1,23 @@
+/*
+===============================================================================
+Performance Analysis (Year-over-Year and Month-over-Month)
+===============================================================================
+Purpose:
+    - To evaluate the performance of products, customers, and regions across
+      different time periods.
+    - To compare current performance against previous periods and identify
+      growth, decline, and performance gaps.
+    - To identify high-performing entities and track business trends over time.
+
+SQL Functions and Clauses Used:
+    - LAG(): Retrieves values from previous rows for period comparisons.
+    - AVG() OVER(): Calculates average values across defined partitions.
+    - CASE: Applies conditional logic to classify performance trends.
+===============================================================================
+*/
+
+
+
 /* Analyze the yearly performance of products by comparing their sales 
 to both the average sales performance of the product and the previous year's sales */
 -- SELECT * FROM gold.fact_sales
