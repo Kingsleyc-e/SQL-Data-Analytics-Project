@@ -1,3 +1,25 @@
+/*
+===============================================================================
+Exploratory Data Analysis (EDA)
+===============================================================================
+Purpose:
+    - To calculate key business metrics and aggregated values for an overview
+      of business performance and to identify trends or anomalies.
+    - To analyse data magnitude and distribution across different dimensions
+      and categories.
+    - To rank products, customers, and other business entities based on
+      performance to identify top performers and laggards.
+
+SQL Functions and Clauses Used:
+    - Aggregate Functions: COUNT(), SUM(), AVG()
+    - Window Ranking Functions: RANK(), ROW_NUMBER()
+    - TOP
+    - GROUP BY, ORDER BY
+===============================================================================
+*/
+
+
+
 -- Find the total sales
 SELECT * FROM gold.fact_sales
 SELECT SUM(sales_amount) total_sales FROM gold.fact_sales
