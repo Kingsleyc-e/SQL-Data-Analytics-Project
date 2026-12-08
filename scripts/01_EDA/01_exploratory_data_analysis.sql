@@ -1,3 +1,24 @@
+/*
+===============================================================================
+Database, Dimensions, and Date Range Exploration
+===============================================================================
+Purpose:
+    - To explore the database structure, including available tables, schemas,
+      columns, and metadata.
+    - To examine the structure and distinct values within dimension tables.
+    - To identify the date ranges of key data points and understand the
+      historical coverage of the data.
+
+SQL Functions and Metadata Used:
+    - INFORMATION_SCHEMA.TABLES
+    - INFORMATION_SCHEMA.COLUMNS
+    - DISTINCT
+    - ORDER BY
+    - MIN(), MAX(), DATEDIFF()
+===============================================================================
+*/
+
+
 -- Explore all objects in the DB
 SELECT * FROM INFORMATION_SCHEMA.TABLES
 
