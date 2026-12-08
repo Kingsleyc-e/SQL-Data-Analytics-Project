@@ -1,3 +1,21 @@
+/*
+===============================================================================
+Part-to-Whole Analysis
+===============================================================================
+Purpose:
+    - To calculate the proportion of individual categories relative to the
+      overall total.
+    - To identify the contribution of each category to total sales.
+    - To highlight the categories that contribute the most to overall business
+      performance.
+
+SQL Functions and Clauses Used:
+    - Aggregate Function: SUM()
+    - Window Function: SUM() OVER() for calculating the overall total.
+===============================================================================
+*/
+
+
 -- Which categories contribute the most to overall sales?
 -- SELECT * FROM gold.dim_products
 SELECT
