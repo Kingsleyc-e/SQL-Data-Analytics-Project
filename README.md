@@ -22,7 +22,7 @@ Run `scripts/00_init_database.sql`. It builds the database from the CSV files in
 
 ## 🗺️ What you build
 
-![The project roadmap](02_docs/Project%20Roadmap.png)
+![The project roadmap](docs/project_roadmap.png)
 
 The project has two parts, and the scripts follow them:
 
